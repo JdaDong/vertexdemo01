@@ -1,0 +1,655 @@
+{
+    "version": "1.4.0",
+    "project": {
+        "name": "vertxdemo01-test",
+        "directory": "/Users/jiangdadong/CodeBuddy/vertxdemo01",
+        "workspaceDir": "/Users/jiangdadong/CodeBuddy/vertxdemo01",
+        "sources": [
+            "/Users/jiangdadong/CodeBuddy/vertxdemo01/src/test/java"
+        ],
+        "dependencies": [
+            "vertxdemo01"
+        ],
+        "classpath": [
+            "/Users/jiangdadong/CodeBuddy/vertxdemo01/target/test-classes",
+            "/Users/jiangdadong/CodeBuddy/vertxdemo01/target/classes",
+            "/Users/jiangdadong/.m2/repository/io/vertx/vertx-core/5.0.10/vertx-core-5.0.10.jar",
+            "/Users/jiangdadong/.m2/repository/io/vertx/vertx-core-logging/5.0.10/vertx-core-logging-5.0.10.jar",
+            "/Users/jiangdadong/.m2/repository/io/netty/netty-common/4.2.12.Final/netty-common-4.2.12.Final.jar",
+            "/Users/jiangdadong/.m2/repository/io/netty/netty-buffer/4.2.12.Final/netty-buffer-4.2.12.Final.jar",
+            "/Users/jiangdadong/.m2/repository/io/netty/netty-transport/4.2.12.Final/netty-transport-4.2.12.Final.jar",
+            "/Users/jiangdadong/.m2/repository/io/netty/netty-handler/4.2.12.Final/netty-handler-4.2.12.Final.jar",
+            "/Users/jiangdadong/.m2/repository/io/netty/netty-transport-native-unix-common/4.2.12.Final/netty-transport-native-unix-common-4.2.12.Final.jar",
+            "/Users/jiangdadong/.m2/repository/io/netty/netty-codec-base/4.2.12.Final/netty-codec-base-4.2.12.Final.jar",
+            "/Users/jiangdadong/.m2/repository/io/netty/netty-handler-proxy/4.2.12.Final/netty-handler-proxy-4.2.12.Final.jar",
+            "/Users/jiangdadong/.m2/repository/io/netty/netty-codec-socks/4.2.12.Final/netty-codec-socks-4.2.12.Final.jar",
+            "/Users/jiangdadong/.m2/repository/io/netty/netty-codec-http/4.2.12.Final/netty-codec-http-4.2.12.Final.jar",
+            "/Users/jiangdadong/.m2/repository/io/netty/netty-codec-compression/4.2.12.Final/netty-codec-compression-4.2.12.Final.jar",
+            "/Users/jiangdadong/.m2/repository/io/netty/netty-codec-http2/4.2.12.Final/netty-codec-http2-4.2.12.Final.jar",
+            "/Users/jiangdadong/.m2/repository/io/netty/netty-resolver/4.2.12.Final/netty-resolver-4.2.12.Final.jar",
+            "/Users/jiangdadong/.m2/repository/io/netty/netty-resolver-dns/4.2.12.Final/netty-resolver-dns-4.2.12.Final.jar",
+            "/Users/jiangdadong/.m2/repository/io/netty/netty-codec-dns/4.2.12.Final/netty-codec-dns-4.2.12.Final.jar",
+            "/Users/jiangdadong/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.18.6/jackson-core-2.18.6.jar",
+            "/Users/jiangdadong/.m2/repository/io/vertx/vertx-web/5.0.10/vertx-web-5.0.10.jar",
+            "/Users/jiangdadong/.m2/repository/io/vertx/vertx-web-common/5.0.10/vertx-web-common-5.0.10.jar",
+            "/Users/jiangdadong/.m2/repository/io/vertx/vertx-auth-common/5.0.10/vertx-auth-common-5.0.10.jar",
+            "/Users/jiangdadong/.m2/repository/io/vertx/vertx-bridge-common/5.0.10/vertx-bridge-common-5.0.10.jar",
+            "/Users/jiangdadong/.m2/repository/io/vertx/vertx-junit5/5.0.10/vertx-junit5-5.0.10.jar",
+            "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.9.3/junit-jupiter-api-5.9.3.jar",
+            "/Users/jiangdadong/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar",
+            "/Users/jiangdadong/.m2/repository/org/junit/platform/junit-platform-commons/1.9.3/junit-platform-commons-1.9.3.jar",
+            "/Users/jiangdadong/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar",
+            "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.9.3/junit-jupiter-params-5.9.3.jar",
+            "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.9.3/junit-jupiter-engine-5.9.3.jar",
+            "/Users/jiangdadong/.m2/repository/org/junit/platform/junit-platform-engine/1.9.3/junit-platform-engine-1.9.3.jar",
+            "/Users/jiangdadong/.m2/repository/io/vertx/vertx-web-client/5.0.10/vertx-web-client-5.0.10.jar",
+            "/Users/jiangdadong/.m2/repository/io/vertx/vertx-uri-template/5.0.10/vertx-uri-template-5.0.10.jar",
+            "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter/5.12.2/junit-jupiter-5.12.2.jar"
+        ],
+        "out": "/Users/jiangdadong/CodeBuddy/vertxdemo01/target",
+        "classesDir": "/Users/jiangdadong/CodeBuddy/vertxdemo01/target/test-classes",
+        "resources": [
+            "/Users/jiangdadong/CodeBuddy/vertxdemo01/src/test/resources"
+        ],
+        "java": {
+            "options": [
+                "-g",
+                "--release",
+                "17",
+                "-encoding",
+                "UTF-8"
+            ]
+        },
+        "test": {
+            "frameworks": [
+                {
+                    "names": [
+                        "com.novocode.junit.JUnitFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "org.scalatest.tools.Framework",
+                        "org.scalatest.tools.ScalaTestFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "org.scalacheck.ScalaCheckFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "org.specs.runner.SpecsFramework",
+                        "org.specs2.runner.Specs2Framework",
+                        "org.specs2.runner.SpecsFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "utest.runner.Framework"
+                    ]
+                },
+                {
+                    "names": [
+                        "munit.Framework"
+                    ]
+                },
+                {
+                    "names": [
+                        "mill.testng.TestNGFramework"
+                    ]
+                }
+            ],
+            "options": {
+                "excludes": [
+                    
+                ],
+                "arguments": [
+                    {
+                        "args": [
+                            "-v",
+                            "-a"
+                        ],
+                        "framework": {
+                            "names": [
+                                "com.novocode.junit.JUnitFramework"
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        "platform": {
+            "name": "jvm",
+            "config": {
+                "home": "/Users/jiangdadong/Library/Java/JavaVirtualMachines/azul-26/Contents/Home",
+                "options": [
+                    
+                ]
+            },
+            "mainClass": [
+                
+            ]
+        },
+        "resolution": {
+            "modules": [
+                {
+                    "organization": "io.vertx",
+                    "name": "vertx-bridge-common",
+                    "version": "5.0.10",
+                    "artifacts": [
+                        {
+                            "name": "vertx-bridge-common",
+                            "path": "/Users/jiangdadong/.m2/repository/io/vertx/vertx-bridge-common/5.0.10/vertx-bridge-common-5.0.10.jar"
+                        },
+                        {
+                            "name": "vertx-bridge-common",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/vertx/vertx-bridge-common/5.0.10/vertx-bridge-common-5.0.10-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.fasterxml.jackson.core",
+                    "name": "jackson-core",
+                    "version": "2.18.6",
+                    "artifacts": [
+                        {
+                            "name": "jackson-core",
+                            "path": "/Users/jiangdadong/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.18.6/jackson-core-2.18.6.jar"
+                        },
+                        {
+                            "name": "jackson-core",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.18.6/jackson-core-2.18.6-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.netty",
+                    "name": "netty-codec-base",
+                    "version": "4.2.12.Final",
+                    "artifacts": [
+                        {
+                            "name": "netty-codec-base",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-codec-base/4.2.12.Final/netty-codec-base-4.2.12.Final.jar"
+                        },
+                        {
+                            "name": "netty-codec-base",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-codec-base/4.2.12.Final/netty-codec-base-4.2.12.Final-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.netty",
+                    "name": "netty-handler",
+                    "version": "4.2.12.Final",
+                    "artifacts": [
+                        {
+                            "name": "netty-handler",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-handler/4.2.12.Final/netty-handler-4.2.12.Final.jar"
+                        },
+                        {
+                            "name": "netty-handler",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-handler/4.2.12.Final/netty-handler-4.2.12.Final-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.junit.jupiter",
+                    "name": "junit-jupiter-params",
+                    "version": "5.9.3",
+                    "artifacts": [
+                        {
+                            "name": "junit-jupiter-params",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.9.3/junit-jupiter-params-5.9.3.jar"
+                        },
+                        {
+                            "name": "junit-jupiter-params",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.9.3/junit-jupiter-params-5.9.3-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.vertx",
+                    "name": "vertx-junit5",
+                    "version": "5.0.10",
+                    "artifacts": [
+                        {
+                            "name": "vertx-junit5",
+                            "path": "/Users/jiangdadong/.m2/repository/io/vertx/vertx-junit5/5.0.10/vertx-junit5-5.0.10.jar"
+                        },
+                        {
+                            "name": "vertx-junit5",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/vertx/vertx-junit5/5.0.10/vertx-junit5-5.0.10-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.junit.jupiter",
+                    "name": "junit-jupiter-engine",
+                    "version": "5.9.3",
+                    "artifacts": [
+                        {
+                            "name": "junit-jupiter-engine",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.9.3/junit-jupiter-engine-5.9.3.jar"
+                        },
+                        {
+                            "name": "junit-jupiter-engine",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.9.3/junit-jupiter-engine-5.9.3-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.junit.jupiter",
+                    "name": "junit-jupiter-api",
+                    "version": "5.9.3",
+                    "artifacts": [
+                        {
+                            "name": "junit-jupiter-api",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.9.3/junit-jupiter-api-5.9.3.jar"
+                        },
+                        {
+                            "name": "junit-jupiter-api",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.9.3/junit-jupiter-api-5.9.3-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.netty",
+                    "name": "netty-codec-http2",
+                    "version": "4.2.12.Final",
+                    "artifacts": [
+                        {
+                            "name": "netty-codec-http2",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-codec-http2/4.2.12.Final/netty-codec-http2-4.2.12.Final.jar"
+                        },
+                        {
+                            "name": "netty-codec-http2",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-codec-http2/4.2.12.Final/netty-codec-http2-4.2.12.Final-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.netty",
+                    "name": "netty-resolver-dns",
+                    "version": "4.2.12.Final",
+                    "artifacts": [
+                        {
+                            "name": "netty-resolver-dns",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-resolver-dns/4.2.12.Final/netty-resolver-dns-4.2.12.Final.jar"
+                        },
+                        {
+                            "name": "netty-resolver-dns",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-resolver-dns/4.2.12.Final/netty-resolver-dns-4.2.12.Final-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.vertx",
+                    "name": "vertx-uri-template",
+                    "version": "5.0.10",
+                    "artifacts": [
+                        {
+                            "name": "vertx-uri-template",
+                            "path": "/Users/jiangdadong/.m2/repository/io/vertx/vertx-uri-template/5.0.10/vertx-uri-template-5.0.10.jar"
+                        },
+                        {
+                            "name": "vertx-uri-template",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/vertx/vertx-uri-template/5.0.10/vertx-uri-template-5.0.10-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.vertx",
+                    "name": "vertx-core-logging",
+                    "version": "5.0.10",
+                    "artifacts": [
+                        {
+                            "name": "vertx-core-logging",
+                            "path": "/Users/jiangdadong/.m2/repository/io/vertx/vertx-core-logging/5.0.10/vertx-core-logging-5.0.10.jar"
+                        },
+                        {
+                            "name": "vertx-core-logging",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/vertx/vertx-core-logging/5.0.10/vertx-core-logging-5.0.10-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.netty",
+                    "name": "netty-common",
+                    "version": "4.2.12.Final",
+                    "artifacts": [
+                        {
+                            "name": "netty-common",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-common/4.2.12.Final/netty-common-4.2.12.Final.jar"
+                        },
+                        {
+                            "name": "netty-common",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-common/4.2.12.Final/netty-common-4.2.12.Final-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.netty",
+                    "name": "netty-codec-http",
+                    "version": "4.2.12.Final",
+                    "artifacts": [
+                        {
+                            "name": "netty-codec-http",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-codec-http/4.2.12.Final/netty-codec-http-4.2.12.Final.jar"
+                        },
+                        {
+                            "name": "netty-codec-http",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-codec-http/4.2.12.Final/netty-codec-http-4.2.12.Final-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.junit.jupiter",
+                    "name": "junit-jupiter",
+                    "version": "5.12.2",
+                    "artifacts": [
+                        {
+                            "name": "junit-jupiter",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter/5.12.2/junit-jupiter-5.12.2.jar"
+                        },
+                        {
+                            "name": "junit-jupiter",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/jupiter/junit-jupiter/5.12.2/junit-jupiter-5.12.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.junit.platform",
+                    "name": "junit-platform-commons",
+                    "version": "1.9.3",
+                    "artifacts": [
+                        {
+                            "name": "junit-platform-commons",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/platform/junit-platform-commons/1.9.3/junit-platform-commons-1.9.3.jar"
+                        },
+                        {
+                            "name": "junit-platform-commons",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/platform/junit-platform-commons/1.9.3/junit-platform-commons-1.9.3-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.netty",
+                    "name": "netty-resolver",
+                    "version": "4.2.12.Final",
+                    "artifacts": [
+                        {
+                            "name": "netty-resolver",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-resolver/4.2.12.Final/netty-resolver-4.2.12.Final.jar"
+                        },
+                        {
+                            "name": "netty-resolver",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-resolver/4.2.12.Final/netty-resolver-4.2.12.Final-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.vertx",
+                    "name": "vertx-web",
+                    "version": "5.0.10",
+                    "artifacts": [
+                        {
+                            "name": "vertx-web",
+                            "path": "/Users/jiangdadong/.m2/repository/io/vertx/vertx-web/5.0.10/vertx-web-5.0.10.jar"
+                        },
+                        {
+                            "name": "vertx-web",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/vertx/vertx-web/5.0.10/vertx-web-5.0.10-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.opentest4j",
+                    "name": "opentest4j",
+                    "version": "1.2.0",
+                    "artifacts": [
+                        {
+                            "name": "opentest4j",
+                            "path": "/Users/jiangdadong/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar"
+                        },
+                        {
+                            "name": "opentest4j",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.netty",
+                    "name": "netty-handler-proxy",
+                    "version": "4.2.12.Final",
+                    "artifacts": [
+                        {
+                            "name": "netty-handler-proxy",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-handler-proxy/4.2.12.Final/netty-handler-proxy-4.2.12.Final.jar"
+                        },
+                        {
+                            "name": "netty-handler-proxy",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-handler-proxy/4.2.12.Final/netty-handler-proxy-4.2.12.Final-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.junit.platform",
+                    "name": "junit-platform-engine",
+                    "version": "1.9.3",
+                    "artifacts": [
+                        {
+                            "name": "junit-platform-engine",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/platform/junit-platform-engine/1.9.3/junit-platform-engine-1.9.3.jar"
+                        },
+                        {
+                            "name": "junit-platform-engine",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/junit/platform/junit-platform-engine/1.9.3/junit-platform-engine-1.9.3-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.netty",
+                    "name": "netty-codec-compression",
+                    "version": "4.2.12.Final",
+                    "artifacts": [
+                        {
+                            "name": "netty-codec-compression",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-codec-compression/4.2.12.Final/netty-codec-compression-4.2.12.Final.jar"
+                        },
+                        {
+                            "name": "netty-codec-compression",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-codec-compression/4.2.12.Final/netty-codec-compression-4.2.12.Final-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.vertx",
+                    "name": "vertx-web-client",
+                    "version": "5.0.10",
+                    "artifacts": [
+                        {
+                            "name": "vertx-web-client",
+                            "path": "/Users/jiangdadong/.m2/repository/io/vertx/vertx-web-client/5.0.10/vertx-web-client-5.0.10.jar"
+                        },
+                        {
+                            "name": "vertx-web-client",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/vertx/vertx-web-client/5.0.10/vertx-web-client-5.0.10-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.netty",
+                    "name": "netty-buffer",
+                    "version": "4.2.12.Final",
+                    "artifacts": [
+                        {
+                            "name": "netty-buffer",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-buffer/4.2.12.Final/netty-buffer-4.2.12.Final.jar"
+                        },
+                        {
+                            "name": "netty-buffer",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-buffer/4.2.12.Final/netty-buffer-4.2.12.Final-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.netty",
+                    "name": "netty-transport",
+                    "version": "4.2.12.Final",
+                    "artifacts": [
+                        {
+                            "name": "netty-transport",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-transport/4.2.12.Final/netty-transport-4.2.12.Final.jar"
+                        },
+                        {
+                            "name": "netty-transport",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-transport/4.2.12.Final/netty-transport-4.2.12.Final-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.netty",
+                    "name": "netty-codec-socks",
+                    "version": "4.2.12.Final",
+                    "artifacts": [
+                        {
+                            "name": "netty-codec-socks",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-codec-socks/4.2.12.Final/netty-codec-socks-4.2.12.Final.jar"
+                        },
+                        {
+                            "name": "netty-codec-socks",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-codec-socks/4.2.12.Final/netty-codec-socks-4.2.12.Final-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.vertx",
+                    "name": "vertx-auth-common",
+                    "version": "5.0.10",
+                    "artifacts": [
+                        {
+                            "name": "vertx-auth-common",
+                            "path": "/Users/jiangdadong/.m2/repository/io/vertx/vertx-auth-common/5.0.10/vertx-auth-common-5.0.10.jar"
+                        },
+                        {
+                            "name": "vertx-auth-common",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/vertx/vertx-auth-common/5.0.10/vertx-auth-common-5.0.10-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.vertx",
+                    "name": "vertx-core",
+                    "version": "5.0.10",
+                    "artifacts": [
+                        {
+                            "name": "vertx-core",
+                            "path": "/Users/jiangdadong/.m2/repository/io/vertx/vertx-core/5.0.10/vertx-core-5.0.10.jar"
+                        },
+                        {
+                            "name": "vertx-core",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/vertx/vertx-core/5.0.10/vertx-core-5.0.10-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.vertx",
+                    "name": "vertx-web-common",
+                    "version": "5.0.10",
+                    "artifacts": [
+                        {
+                            "name": "vertx-web-common",
+                            "path": "/Users/jiangdadong/.m2/repository/io/vertx/vertx-web-common/5.0.10/vertx-web-common-5.0.10.jar"
+                        },
+                        {
+                            "name": "vertx-web-common",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/vertx/vertx-web-common/5.0.10/vertx-web-common-5.0.10-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.netty",
+                    "name": "netty-codec-dns",
+                    "version": "4.2.12.Final",
+                    "artifacts": [
+                        {
+                            "name": "netty-codec-dns",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-codec-dns/4.2.12.Final/netty-codec-dns-4.2.12.Final.jar"
+                        },
+                        {
+                            "name": "netty-codec-dns",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-codec-dns/4.2.12.Final/netty-codec-dns-4.2.12.Final-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.netty",
+                    "name": "netty-transport-native-unix-common",
+                    "version": "4.2.12.Final",
+                    "artifacts": [
+                        {
+                            "name": "netty-transport-native-unix-common",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-transport-native-unix-common/4.2.12.Final/netty-transport-native-unix-common-4.2.12.Final.jar"
+                        },
+                        {
+                            "name": "netty-transport-native-unix-common",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/io/netty/netty-transport-native-unix-common/4.2.12.Final/netty-transport-native-unix-common-4.2.12.Final-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apiguardian",
+                    "name": "apiguardian-api",
+                    "version": "1.1.2",
+                    "artifacts": [
+                        {
+                            "name": "apiguardian-api",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar"
+                        },
+                        {
+                            "name": "apiguardian-api",
+                            "classifier": "sources",
+                            "path": "/Users/jiangdadong/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2-sources.jar"
+                        }
+                    ]
+                }
+            ]
+        },
+        "tags": [
+            "test"
+        ]
+    }
+}
